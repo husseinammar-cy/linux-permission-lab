@@ -4,10 +4,10 @@
 
 No backend. No database. No login. No build step. Serve the folder with any static server and it runs (see *Installation* — browsers block ES modules on `file://`).
 
-**[Live demo →](https://0xfuz.github.io/linux-permission-lab/)**
+**[Live demo →](https://husseinammr.github.io/linux-permission-lab/)**
 
-![CI](https://github.com/0xfuz/linux-permission-lab/actions/workflows/ci.yml/badge.svg)
-![Deploy](https://github.com/0xfuz/linux-permission-lab/actions/workflows/deploy.yml/badge.svg)
+![CI](https://github.com/husseinammr/linux-permission-lab/actions/workflows/ci.yml/badge.svg)
+![Deploy](https://github.com/husseinammr/linux-permission-lab/actions/workflows/deploy.yml/badge.svg)
 ![MIT License](https://img.shields.io/badge/license-MIT-blue)
 
 The fastest way to see it is to open the live demo link above; screenshots below are a secondary reference.
@@ -54,7 +54,7 @@ Not included yet — the live demo above is the current source of truth for what
 No dependencies, no package manager, no build step.
 
 ```bash
-git clone https://github.com/0xfuz/linux-permission-lab.git
+git clone https://github.com/husseinammr/linux-permission-lab.git
 cd linux-permission-lab
 ```
 
@@ -241,11 +241,9 @@ Released under the [MIT License](LICENSE) — free to use, modify and deploy for
 
 ## Credits
 
-**Created by [0x0MAr](https://github.com/0xfuz)**
+**Created by [Hussein Ammar](https://github.com/husseinammr)** · حسين عمار
 
-- GitHub: [github.com/0xfuz](https://github.com/0xfuz)
-- X / Twitter: [x.com/_7pwn](https://x.com/_7pwn)
-- Instagram: [instagram.com/0xfuz](https://instagram.com/0xfuz) · [instagram.com/_7pwn](https://instagram.com/_7pwn)
+- GitHub: [github.com/husseinammr](https://github.com/husseinammr)
 
 ---
 
