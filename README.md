@@ -1,5 +1,7 @@
 # Linux Permission Lab
 
+> 🔗 **See also:** [Linux Security Lab](https://github.com/husseinammar-cy/linux-security-lab) is the broader Arabic/English learning platform (lessons, quizzes, scenarios). This repo focuses on file permissions, ACLs and SUID.
+
 **v2.13.0** — An interactive, browser-only playground for learning the Linux file permission model AND the system-investigation skills built on top of it — the owner/group/others triad, ACLs, SUID/SGID/sticky, plus process, log, service and network enumeration — through simulation, guided labs, challenges, state-checked terminal scenarios and quizzes rather than memorization.
 
 No backend. No database. No login. No build step. Serve the folder with any static server and it runs (see *Installation* — browsers block ES modules on `file://`).
