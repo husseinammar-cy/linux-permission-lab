@@ -1,3 +1,7 @@
+<!-- banner -->
+<p align="center"><img src="docs/banner.svg" alt="Linux Permission Lab" width="100%"></p>
+<!-- /banner -->
+
 # Linux Permission Lab
 
 > 🔗 **See also:** [Linux Security Lab](https://github.com/husseinammar-cy/linux-security-lab) is the broader Arabic/English learning platform (lessons, quizzes, scenarios). This repo focuses on file permissions, ACLs and SUID.
